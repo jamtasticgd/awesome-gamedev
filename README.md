@@ -96,6 +96,7 @@ This is released under a Creative Commons Attribution Share A like license, vers
 - [GDC Vault](https://www.gdcvault.com/) 🇺🇸
 - [Grassetti Art](https://gumroad.com/grassettiart) 🇺🇸
 - [Indústria de jogos](http://www.industriadejogos.com.br) 🇧🇷
+- [Mint Free 3D Models](https://mint.gg/free-3d-models) 🇺🇸
 - [Newzoo](https://newzoo.com) 🇺🇸
 - [Polycount](https://polycount.com) 🇺🇸
 - [RespawnStack](https://respawnstack.com) 🇺🇸
