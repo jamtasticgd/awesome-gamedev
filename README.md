@@ -94,6 +94,7 @@ This is released under a Creative Commons Attribution Share A like license, vers
 - [Game Developer](https://gamedeveloper.com.br) 🇧🇷
 - [Game Developer Roadmap](https://github.com/utilForever/game-developer-roadmap) 🇺🇸
 - [Gamedev Brasil](http://www.gamedev.com.br) 🇧🇷
+- [Modelfy Roblox 3D Model Generator](https://modelfy.art/roblox-3d-model-generator) 🇺🇸
 - [Gamesindustry.biz](https://www.gamesindustry.biz) 🇺🇸
 - [GDC Vault](https://www.gdcvault.com/) 🇺🇸
 - [Grassetti Art](https://gumroad.com/grassettiart) 🇺🇸
