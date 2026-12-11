@@ -1,4 +1,4 @@
-﻿# Awesome Gamedev
+# Awesome Gamedev
 Our curated list of good stuff related to the development of games.
 
 This is released under a Creative Commons Attribution Share A like license, version 4.0. You can find its text in the LICENSE.md file.
@@ -115,10 +115,10 @@ This is released under a Creative Commons Attribution Share A like license, vers
 
 ## Jobs / Vagas
 
+- [ArtBlast](https://artblast.co/) 🇺🇸 $
 - [Games Job](http://www.gamesjob.com.br) 🇺🇸
 - [Vagas CG](https://vagascg.com.br) 🇧🇷
 - [Vagas BR](https://twitter.com/vaggasbr) 🇧🇷
-- [ArtBlast](https://artblast.co/) 🇺🇸 $
 
 ## Videos Courses
 
