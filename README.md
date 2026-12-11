@@ -118,6 +118,7 @@ This is released under a Creative Commons Attribution Share A like license, vers
 - [Games Job](http://www.gamesjob.com.br) 🇺🇸
 - [Vagas CG](https://vagascg.com.br) 🇧🇷
 - [Vagas BR](https://twitter.com/vaggasbr) 🇧🇷
+- [ArtBlast](https://artblast.co/) 🇺🇸 $
 
 ## Videos Courses
 
