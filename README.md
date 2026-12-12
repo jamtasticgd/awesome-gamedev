@@ -165,6 +165,7 @@ This is released under a Creative Commons Attribution Share A like license, vers
 
 - [Gosu](https://www.libgosu.org/)
 - [Phaser](https://phaser.io/)
+- [PixelRope](https://github.com/Lost-Rabbit-Digital/lrd_pixel_rope_physics) - Pixel-perfect 2D Verlet rope physics addon for Godot 4.
 - [Simple Direct Library](http://www.libsdl.org)
 
 ### Audio
