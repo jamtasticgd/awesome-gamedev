@@ -89,7 +89,6 @@ This is released under a Creative Commons Attribution Share A like license, vers
 - [FrameSprite](https://www.framesprite.com/) 🇺🇸
 - [GameIdea](https://gameidea.org) 🇺🇸
 - [GamaSutra](https://www.gamasutra.com/) 🇺🇸
-- [Game Carrer Guide](https://www.gamecareerguide.com) 🇺🇸
 - [Game Design Path](https://gamedesignpath.com) 🇺🇸
 - [Game Developer](https://gamedeveloper.com.br) 🇧🇷
 - [Game Developer Roadmap](https://github.com/utilForever/game-developer-roadmap) 🇺🇸
@@ -103,6 +102,7 @@ This is released under a Creative Commons Attribution Share A like license, vers
 - [Polycount](https://polycount.com) 🇺🇸
 - [RespawnStack](https://respawnstack.com) 🇺🇸
 - [SFXMint](https://sfxmint.com) 🇺🇸
+- [Stlify](https://stlify.ai) 🇺🇸
 - [Three Hundred Mechanics](http://www.squidi.net) 🇺🇸
 
 ## Forums
