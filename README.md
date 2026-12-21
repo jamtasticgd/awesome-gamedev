@@ -158,6 +158,7 @@ This is released under a Creative Commons Attribution Share A like license, vers
 - [Unreal Engine](https://www.unrealengine.com/pt-BR)
 - [Stride](https://www.stride3d.net/)
 - [ThreeNative](https://threenative.com/)
+- [Seele AI](https://www.seeles.ai/)
 
 ## Game Libs and Frameworks
 
