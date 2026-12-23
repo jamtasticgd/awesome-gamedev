@@ -160,11 +160,13 @@ An entry with two flags is available in both languages. A **$** marks a paid res
 - [Game Design Path](https://gamedesignpath.com) 🇺🇸
 - [GameIdea](https://gameidea.org) 🇺🇸
 - [GDC Vault](https://gdcvault.com/) 🇺🇸
+- [Seele AI](https://www.seeles.ai/) 🇺🇸
 - [Three Hundred Mechanics](http://www.squidi.net) 🇺🇸
 
 ### Art, Audio and Assets
 
 - [3D Total](https://www.3dtotal.com) 🇺🇸
+- [BlenderAPI](https://blenderapi.com) 🇺🇸 $
 - [Animate4Me](https://animate4me.com) 🇺🇸 $
 - [BlenderAPI](https://blenderapi.com) 🇺🇸 $
 - [Cinevva Guided Rigger](https://app.cinevva.com/mixamo) 🇺🇸
