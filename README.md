@@ -160,6 +160,7 @@ An entry with two flags is available in both languages. A **$** marks a paid res
 - [Game Design Path](https://gamedesignpath.com) 🇺🇸
 - [GameIdea](https://gameidea.org) 🇺🇸
 - [GDC Vault](https://gdcvault.com/) 🇺🇸
+- [Stlify](https://stlify.ai) 🇺🇸
 - [Three Hundred Mechanics](http://www.squidi.net) 🇺🇸
 
 ### Art, Audio and Assets
