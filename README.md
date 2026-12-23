@@ -168,6 +168,7 @@ An entry with two flags is available in both languages. A **$** marks a paid res
 - [3D Total](https://www.3dtotal.com) 🇺🇸
 - [BlenderAPI](https://blenderapi.com) 🇺🇸 $
 - [Animate4Me](https://animate4me.com) 🇺🇸 $
+- [Cinevva Guided Rigger](https://app.cinevva.com/mixamo) 🇺🇸
 - [FrameSprite](https://www.framesprite.com/) 🇺🇸
 - [Grassetti Art](https://grassettiart.gumroad.com/) 🇺🇸
 - [Mint Free 3D Models](https://mint.gg/free-3d-models) 🇺🇸
