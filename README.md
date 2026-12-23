@@ -166,7 +166,6 @@ An entry with two flags is available in both languages. A **$** marks a paid res
 ### Art, Audio and Assets
 
 - [3D Total](https://www.3dtotal.com) 🇺🇸
-- [BlenderAPI](https://blenderapi.com) 🇺🇸 $
 - [Animate4Me](https://animate4me.com) 🇺🇸 $
 - [BlenderAPI](https://blenderapi.com) 🇺🇸 $
 - [Cinevva Guided Rigger](https://app.cinevva.com/mixamo) 🇺🇸
