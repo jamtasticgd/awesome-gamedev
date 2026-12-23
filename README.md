@@ -158,6 +158,7 @@ An entry with two flags is available in both languages. A **$** marks a paid res
 - [DesignBetter](https://designbetter.com/) 🇺🇸
 - [Fabien Sanglard's Website](https://fabiensanglard.net/) 🇺🇸
 - [Game Design Path](https://gamedesignpath.com) 🇺🇸
+- [GameDevDex](https://gamedevdex.com/) 🇺🇸
 - [GameIdea](https://gameidea.org) 🇺🇸
 - [GDC Vault](https://gdcvault.com/) 🇺🇸
 - [Seele AI](https://www.seeles.ai/) 🇺🇸
