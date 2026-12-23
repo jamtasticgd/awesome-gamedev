@@ -173,6 +173,7 @@ An entry with two flags is available in both languages. A **$** marks a paid res
 - [Polycount](https://polycount.com) 🇺🇸
 - [RespawnStack](https://respawnstack.com) 🇺🇸
 - [SFXMint](https://sfxmint.com) 🇺🇸
+- [SpriteSheetGen](https://spritesheetgen.com/video-to-sprite-sheet/) 🇺🇸
 
 ## Forums
 
