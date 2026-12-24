@@ -173,6 +173,7 @@ An entry with two flags is available in both languages. A **$** marks a paid res
 - [FrameSprite](https://www.framesprite.com/) 🇺🇸
 - [Grassetti Art](https://grassettiart.gumroad.com/) 🇺🇸
 - [Mint Free 3D Models](https://mint.gg/free-3d-models) 🇺🇸
+- [PixelArtHive](https://pixelarthive.com/) 🇺🇸
 - [Polycount](https://polycount.com) 🇺🇸
 - [RespawnStack](https://respawnstack.com) 🇺🇸
 - [SFXMint](https://sfxmint.com) 🇺🇸
