@@ -176,6 +176,7 @@ An entry with two flags is available in both languages. A **$** marks a paid res
 - [Polycount](https://polycount.com) 🇺🇸
 - [RespawnStack](https://respawnstack.com) 🇺🇸
 - [SFXMint](https://sfxmint.com) 🇺🇸
+- [Sprite Sheet Cutter](https://spritesheetcutter.com/) 🇺🇸
 - [SpriteAI free sprite packs](https://spriteai.io/free-sprite-sheets) 🇺🇸
 - [SpriteSheetGen](https://spritesheetgen.com/video-to-sprite-sheet/) 🇺🇸
 - [Stlify](https://stlify.ai) 🇺🇸 $
