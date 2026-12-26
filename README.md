@@ -172,6 +172,7 @@ An entry with two flags is available in both languages. A **$** marks a paid res
 - [Cinevva Guided Rigger](https://app.cinevva.com/mixamo) 🇺🇸
 - [FrameSprite](https://www.framesprite.com/) 🇺🇸
 - [Grassetti Art](https://grassettiart.gumroad.com/) 🇺🇸
+- [Lantern & Rocket Game Assets](https://samautogear-commits.github.io/game-assets/) 🇺🇸 $
 - [Mint Free 3D Models](https://mint.gg/free-3d-models) 🇺🇸
 - [Polycount](https://polycount.com) 🇺🇸
 - [RespawnStack](https://respawnstack.com) 🇺🇸
