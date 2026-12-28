@@ -190,6 +190,7 @@ An entry with two flags is available in both languages. A **$** marks a paid res
 
 ### Game Engines
 
+- [Brakvo](https://brakvo.pages.dev/) 🇺🇸
 - [Construct](https://www.construct.net/) 🇺🇸
 - [CryEngine](https://www.cryengine.com/) 🇺🇸
 - [GameMaker](https://gamemaker.io/) 🇺🇸
