@@ -180,6 +180,7 @@ An entry with two flags is available in both languages. A **$** marks a paid res
 - [Polycount](https://polycount.com) 🇺🇸
 - [RespawnStack](https://respawnstack.com) 🇺🇸
 - [SFXMint](https://sfxmint.com) 🇺🇸
+- [Sprite Rest Pivot Preview](https://mikekhaytman.com/projects/sprite-pivot/) 🇺🇸 $
 - [SpriteAI free sprite packs](https://spriteai.io/free-sprite-sheets) 🇺🇸
 - [SpriteSheetGen](https://spritesheetgen.com/video-to-sprite-sheet/) 🇺🇸
 - [Stlify](https://stlify.ai) 🇺🇸 $
