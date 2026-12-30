@@ -171,6 +171,7 @@ An entry with two flags is available in both languages. A **$** marks a paid res
 - [Animate4Me](https://animate4me.com) 🇺🇸 $
 - [BlenderAPI](https://blenderapi.com) 🇺🇸 $
 - [Cinevva Guided Rigger](https://app.cinevva.com/mixamo) 🇺🇸
+- [Cosindra Free Animations](https://cosindra.ai/motionsmith/free-animations) 🇺🇸
 - [FrameSprite](https://www.framesprite.com/) 🇺🇸
 - [Grassetti Art](https://grassettiart.gumroad.com/) 🇺🇸
 - [Horrd](https://horrd.com/models/) 🇺🇸
