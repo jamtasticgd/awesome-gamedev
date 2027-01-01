@@ -156,6 +156,7 @@ An entry with two flags is available in both languages. A **$** marks a paid res
 
 - [Deceptive Design (formerly Dark Patterns)](https://www.deceptive.design/) 🇺🇸
 - [DesignBetter](https://designbetter.com/) 🇺🇸
+- [Draw Call Breakdown](https://codence-d.github.io/drawcall-breakdown/) 🇺🇸
 - [Fabien Sanglard's Website](https://fabiensanglard.net/) 🇺🇸
 - [Game Design Path](https://gamedesignpath.com) 🇺🇸
 - [GameDevDex](https://gamedevdex.com/) 🇺🇸
