@@ -164,6 +164,7 @@ An entry with two flags is available in both languages. A **$** marks a paid res
 - [MetaBuff](https://metabuff.dev) 🇺🇸
 - [Seele AI](https://www.seeles.ai/) 🇺🇸
 - [Three Hundred Mechanics](http://www.squidi.net) 🇺🇸
+- [robux-tax-and-devex-math (npm / PyPI)](https://www.npmjs.com/package/robux-tax-and-devex-math) 🇺🇸
 
 ### Art, Audio and Assets
 
