@@ -161,7 +161,6 @@ An entry with two flags is available in both languages. A **$** marks a paid res
 - [GameDevDex](https://gamedevdex.com/) 🇺🇸
 - [GameIdea](https://gameidea.org) 🇺🇸
 - [GDC Vault](https://gdcvault.com/) 🇺🇸
-- [Import Sprite Sheets in Godot 4 (Celpix)](https://celpix.app/blog/import-sprite-sheets-godot-4-animatedsprite2d/) 🇺🇸
 - [MetaBuff](https://metabuff.dev) 🇺🇸
 - [Seele AI](https://www.seeles.ai/) 🇺🇸
 - [Three Hundred Mechanics](http://www.squidi.net) 🇺🇸
@@ -171,6 +170,7 @@ An entry with two flags is available in both languages. A **$** marks a paid res
 - [3D Total](https://www.3dtotal.com) 🇺🇸
 - [Animate4Me](https://animate4me.com) 🇺🇸 $
 - [BlenderAPI](https://blenderapi.com) 🇺🇸 $
+- [Celpix](https://celpix.app/) 🇺🇸
 - [Cinevva Guided Rigger](https://app.cinevva.com/mixamo) 🇺🇸
 - [Cosindra Free Animations](https://cosindra.ai/motionsmith/free-animations) 🇺🇸
 - [FrameSprite](https://www.framesprite.com/) 🇺🇸
