@@ -205,6 +205,7 @@ An entry with two flags is available in both languages. A **$** marks a paid res
 - [JNGL](https://github.com/jhasse/jngl) 🇺🇸
 - [OGRE (Object-Oriented Graphics Rendering Engine)](https://www.ogre3d.org/) 🇺🇸
 - [Open 3D Engine](https://o3de.org/) 🇺🇸
+- [Space3d](https://space3d.dev/) 🇺🇸
 - [Stride](https://www.stride3d.net/) 🇺🇸
 - [ThreeNative](https://threenative.com/) 🇺🇸
 - [Unity](https://unity.com/) 🇺🇸
